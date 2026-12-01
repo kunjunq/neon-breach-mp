@@ -1,0 +1,13 @@
+{
+  "name": "neon-breach-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket multiplayer server for NEON//BREACH mini game",
+  "main": "mp-server.js",
+  "scripts": {
+    "start": "node mp-server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
