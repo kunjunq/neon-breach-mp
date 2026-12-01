@@ -17,7 +17,7 @@
 const http = require('http');
 const crypto = require('crypto');
 
-const PORT = Number(process.env.PORT || process.argv[2] || 8787);
+const PORT = Number(process.env.PORT || process.argv[2] || 8000);
 const GUID = '258EAFA5-E914-47DA-95CA-C5AB0DC85B11';
 
 const clients = new Map();
